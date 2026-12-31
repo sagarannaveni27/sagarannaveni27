@@ -9,7 +9,6 @@
 ![UV](https://img.shields.io/badge/UV-1d1f21?style=flat&logo=uv&logoColor=white&labelColor=3E8EDE)
 ![FastAPI](https://img.shields.io/badge/FastAPI-1d1f21?style=flat&logo=fastapi&logoColor=white&labelColor=009688)
 ![SQLModel](https://img.shields.io/badge/SQLModel-1d1f21?style=flat&logo=fastapi&logoColor=white&labelColor=336791)
-![Supabase](https://img.shields.io/badge/Supabase-1d1f21?style=flat&logo=supabase&logoColor=white&labelColor=3ECF8E)
 ![MongoDB](https://img.shields.io/badge/MongoDB-1d1f21?style=flat&logo=mongodb&logoColor=white&labelColor=009688)
   
 </div>
