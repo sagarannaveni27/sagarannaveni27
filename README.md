@@ -1,32 +1,30 @@
-<h1 align="center">Hello 👋, I'm Sagar</h1>
 
+<h1 align="center">Hi, I'm Sagar 👋</h1>
+
+<p align="center">
+  I build Python APIs with FastAPI and work with SQLModel and MongoDB.
+</p>
+
+<h2 align="center">Tech Stack</h2>
 
 <div align="center">
 
-# 🛠️ Skills and Technologies
-
-![](https://img.shields.io/badge/Python-1d1f21?style=flat&logo=python&logoColor=white&labelColor=3776AB)
-![UV](https://img.shields.io/badge/UV-1d1f21?style=flat&logo=uv&logoColor=white&labelColor=3E8EDE)
+![Python](https://img.shields.io/badge/Python-1d1f21?style=flat&logo=python&logoColor=white&labelColor=3776AB)
+![uv](https://img.shields.io/badge/uv-1d1f21?style=flat&logo=uv&logoColor=white&labelColor=6E56CF)
 ![FastAPI](https://img.shields.io/badge/FastAPI-1d1f21?style=flat&logo=fastapi&logoColor=white&labelColor=009688)
-![SQLModel](https://img.shields.io/badge/SQLModel-1d1f21?style=flat&logo=fastapi&logoColor=white&labelColor=336791)
-![MongoDB](https://img.shields.io/badge/MongoDB-1d1f21?style=flat&logo=mongodb&logoColor=white&labelColor=009688)
-  
+![SQLModel](https://img.shields.io/badge/SQLModel-336791?style=flat)
+![MongoDB](https://img.shields.io/badge/MongoDB-1d1f21?style=flat&logo=mongodb&logoColor=white&labelColor=13804A)
+
 </div>
+
+<h2 align="center">GitHub Activity</h2>
+
 <div align="center">
 
-# 📊 GitHub Stats:
-<!--![](https://github-readme-stats.vercel.app/api?username=sagarannaveni27&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>-->
-<!--[![](https://nirzak-streak-stats.vercel.app?user=sagarannaveni27&theme=dark)](https://git.io/streak-stats)<br/>-->
-<!--[![GitHub Streak](https://streak-stats.demolab.com?user=sagarannaveni27)](https://git.io/streak-stats)-->
-[![GitHub Streak](https://streak-stats.demolab.com?user=sagarannaveni27&theme=dark)](https://git.io/streak-stats)
-<!--[![GitHub Streak](https://streak-stats.demolab.com?user=sagarannaveni27)](https://git.io/streak-stats)-->
-<!-- Copy-paste in your Readme.md file -->
+[![GitHub contribution streak for sagarannaveni27](https://streak-stats.demolab.com?user=sagarannaveni27&theme=dark&hide_border=true)](https://github.com/sagarannaveni27)
 
-<!-- Made with [OSS Insight](https://ossinsight.io/) -->
-![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sagarannaveni27&theme=transparent)
-![](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sagarannaveni27&theme=transparent)
-<!--![](https://github-readme-stats.vercel.app/api/top-langs/?username=Chekresh98&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)-->
+![GitHub activity overview for sagarannaveni27](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sagarannaveni27&theme=transparent)
 
----
-<!--[![GitHub Streak](https://nirzak-streak-stats.vercel.app?user=sagarannaveni27&theme=transparent&hide_border=true&exclude_days=Sun%2CSat)](https://git.io/streak-stats)-->
-</div> 
+![Most-used languages by commit count for sagarannaveni27](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sagarannaveni27&theme=transparent)
+
+</div>
